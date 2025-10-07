@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>com.example</groupId>
 	<artifactId>TrainingPortal</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1.live-SNAPSHOT</version>
 	<name>TrainingPortal</name>
 	<description>Demo project for Spring Boot</description>
 	<properties>
@@ -25,6 +25,12 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-data-jdbc</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>com.github.ben-manes.caffeine</groupId>
+			<artifactId>caffeine</artifactId>
+			<version>3.1.8</version>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
@@ -90,6 +96,4 @@
 			</plugin>
 		</plugins>
 	</build>
-
-
 </project>
